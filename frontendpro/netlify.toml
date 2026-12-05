@@ -2,7 +2,6 @@
   command = "npm run build"
   publish = "dist"
   functions = "netlify/functions"
-  base = "frontendpro"
 
 [[redirects]]
   from = "/api/getToken"
@@ -17,7 +16,7 @@
 [[redirects]]
   from = "/*"
   to = "/index.html"
-  status = 200[build]
+  status = 200
   command = "npm run build"
   publish = "dist"
   functions = "netlify/functions"
