@@ -796,7 +796,7 @@
 /* Floating CTA & Popover */
 .floating-cta-root {
   position: fixed;
-  bottom: 1.9rem;
+  bottom: 3.5rem;
   right: 1.5rem;
   z-index: 40;
   display: flex;
