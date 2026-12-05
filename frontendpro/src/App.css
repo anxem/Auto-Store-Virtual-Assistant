@@ -796,7 +796,7 @@
 /* Floating CTA & Popover */
 .floating-cta-root {
   position: fixed;
-  bottom: 3.5rem;
+  bottom: 1.5rem;
   right: 1.5rem;
   z-index: 40;
   display: flex;
@@ -882,6 +882,10 @@
 }
 
 .support-button {
+  position: relative;
+  bottom: 0.72rem;
+  right: 0;
+  z-index: 20;
   display: inline-flex;
   align-items: center;
   justify-content: center;
